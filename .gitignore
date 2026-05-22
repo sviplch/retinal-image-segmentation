@@ -1,0 +1,33 @@
+# 虚拟环境
+venv/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+
+# 模型权重文件 (太大不上传)
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.onnx
+
+# 数据集 (本地存储)
+data/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# 临时文件
+*.log
+*.tmp
